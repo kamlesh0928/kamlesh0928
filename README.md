@@ -13,63 +13,6 @@
 
 <hr>
 
-## 🚀 Projects
-
-<div align="center">
-  <table style="width: 100%; max-width: 900px; border-collapse: collapse;">
-    <tr>
-      <td width="50%" valign="middle" style="padding: 15px;">
-        <a href="https://aidentify-frontend.vercel.app/" target="_blank">
-          <img src="./assets/AIdentify.webp" width="100%" style="border-radius:10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="AIdentify Project">
-        </a>
-      </td>
-      <td width="50%" valign="middle" style="padding: 15px 25px;">
-        <h3 style="margin-top: 0;">AIdentify</h3>
-        <p>An advanced detection tool designed to analyze media and accurately determine if it is AI-generated.</p>
-        <p><b>Tech Stack:</b> Next.js, TypeScript, Python, MongoDB, Gemini</p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="middle" style="padding: 15px;">
-        <a href="https://github.com/kamlesh0928/code-parivartan" target="_blank">
-          <img src="./assets/Code_Parivartan.webp" width="100%" style="border-radius:10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Code Parivartan Project">
-        </a>
-      </td>
-      <td width="50%" valign="middle" style="padding: 15px 25px;">
-        <h3 style="margin-top: 0;">Code Parivartan</h3>
-        <p>An Agentic AI tool that automatically improves, updates, and adds new features to any public GitHub repository based on simple text prompts.</p>
-        <p><b>Tech Stack:</b> Python, Flask, Gemini, GitHub, Next.js, TypeScript</p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="middle" style="padding: 15px;">
-        <a href="https://meetly-frontend-3qae.onrender.com/" target="_blank">
-          <img src="./assets/Meetly.webp" width="100%" style="border-radius:10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="Meetly Project">
-        </a>
-      </td>
-      <td width="50%" valign="middle" style="padding: 15px 25px;">
-        <h3 style="margin-top: 0;">Meetly</h3>
-        <p>A comprehensive video conferencing platform featuring seamless scheduling, secure real-time communication, and interactive meeting tools.</p>
-        <p><b>Tech Stack:</b> React, WebRTC, Socket.io, JavaScript</p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="middle" style="padding: 15px;">
-        <a href="https://github.com/kamlesh0928/chatup" target="_blank">
-          <img src="./assets/ChatUp.webp" width="100%" style="border-radius:10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" alt="ChatUp Project">
-        </a>
-      </td>
-      <td width="50%" valign="middle" style="padding: 15px 25px;">
-        <h3 style="margin-top: 0;">ChatUp</h3>
-        <p>A secure, cross-platform chat application delivering instant real-time messaging and robust user authentication.</p>
-        <p><b>Tech Stack:</b> Flutter, Dart, Firebase, BLoC, Cubit</p>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br>
-
 ## 💻 Tech Stack
 
 **Languages:**
